@@ -964,7 +964,7 @@ def prepare_ml():
             problem_type=problem_type,
             ml_error=f"'{target_column}' must be a numeric column for Linear Regression."
         )
-    
+     
     df = df.dropna(subset=[target_column])
     
     X = df.drop(columns=[target_column])
