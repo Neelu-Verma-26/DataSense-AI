@@ -301,9 +301,16 @@ def upload():
     filename = None
     if request.method == "POST":
         uploaded_file = request.files.get("file")
-
         if uploaded_file is None or uploaded_file.filename == "":
-            return "No file selected"
+            return render_template(
+                "index.html",
+                error="No file selected. Please choose a CSV file."
+            )
+        if not uploaded_file.filename.lower().endswith('.csv'):
+            return render_template(
+                "index.html",
+                error="Invalid file format. Please upload a CSV file."
+            )
 
         print("Filename:", uploaded_file.filename)
 
@@ -320,8 +327,24 @@ def upload():
         session["file_path"] = file_path
 
         uploaded_file.save(file_path)
-        df = pd.read_csv(file_path)
+        try:
+            df = pd.read_csv(file_path, encoding="utf-8-sig")
 
+        except UnicodeDecodeError:
+            try:
+                df = pd.read_csv(file_path, encoding="cp1252")
+
+            except Exception:
+                return render_template(
+                    "index.html",
+                    error="Unable to read this CSV file. Please check its encoding and format."
+                )
+
+        except pd.errors.ParserError:
+            return render_template(
+                "index.html",
+                error="Invalid CSV structure. Please upload a properly formatted CSV file."
+            )
         report = generate_dataset_report(df)
 
     return render_template("index.html",

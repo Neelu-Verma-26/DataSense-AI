@@ -138,6 +138,11 @@
         <div id="dataset" class="card mt-4 shadow-sm rounded-4 border-0">
             <div class="card-header bg-primary text-white rounded-top-4 py-3">
                 <h5 class="mb-0">📁 Upload Dataset</h5>
+                {% if error %}
+                    <div class="alert alert-danger mt-3">
+                        {{ error }}
+                    </div>
+                {% endif %}
             </div>
             <div class="card-body p-4">
             {% if not filename %}

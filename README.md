@@ -1,8 +1,8 @@
 # 🚀 DataSense AI
 
-An AI-powered Data Quality & Model Monitoring Platform built with Flask and Python.
+An AI-powered Data Quality Analysis and Machine Learning Platform built with Python and Flask.
 
-DataSense AI is a web-based application that enables users to upload CSV datasets, analyze data quality, clean missing and duplicate values, generate statistical insights, visualize data, and download cleaned datasets and analysis reports through an interactive dashboard.
+DataSense AI is a web-based platform that allows users to upload CSV datasets, analyze data quality, clean data, generate statistical insights, create visualizations, train and compare machine learning models, make predictions, and download analysis reports through an interactive dashboard.
 
 ## ✨ Features
 
@@ -33,6 +33,18 @@ DataSense AI is a web-based application that enables users to upload CSV dataset
 - 📥 Download cleaned dataset
 - 📄 Download analysis report
 - 🎨 Responsive Bootstrap dashboard
+### 🤖 Machine Learning
+- Select target columns for model training
+- Support for Regression and Classification tasks
+- Train Linear Regression and Random Forest Regression models
+- Train Logistic Regression and Random Forest Classification models
+- Compare multiple machine learning models
+- Evaluate models using appropriate performance metrics
+- Display confusion matrices for classification
+- Visualize Random Forest feature importance
+- Automatically select and save the best-performing model
+- Make predictions using trained models
+- Handle numerical and categorical features through preprocessing pipelines
 
 ## 🛠️ Tech Stack
 
@@ -43,6 +55,10 @@ DataSense AI is a web-based application that enables users to upload CSV dataset
 ### Data Processing
 - Pandas
 - NumPy
+
+### Machine Learning
+- Scikit-learn
+- Joblib
 
 ### Data Visualization
 - Matplotlib
@@ -132,23 +148,18 @@ python app.py
 ```
 http://127.0.0.1:5001
 ```
-
 ## 🚀 Future Enhancements
 
-The current release (**Version 0.1**) focuses on data quality analysis, cleaning, visualization, and reporting.
+The current release (**Version 2.0**) provides data quality analysis, data cleaning, statistical analysis, visualization, machine learning, prediction, and report generation.
 
-Future versions of DataSense AI will include:
+Future improvements may include:
 
 - 🔐 User Authentication (Login & Registration)
 - 📂 Dataset History Management
-- 🗄 Database Integration (SQLite/PostgreSQL)
-- 🤖 Machine Learning Model Training
-- 📊 Automatic Model Comparison
-- 🎯 Prediction on New Datasets
-- 📈 Interactive Dashboard with Sidebar Navigation
-- 📄 PDF Report Generation
 - 🐳 Docker Support
-- ☁️ Cloud Deployment
+- 📊 Advanced Model Monitoring
+- 📈 Model Performance Tracking
+- 🔔 Automated Alerts for Model Performance Changes
 
 ## 👩‍💻 Author
 
