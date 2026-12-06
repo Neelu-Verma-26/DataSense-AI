@@ -97,6 +97,22 @@ DataSense-AI/
 └── templates/
 ```
 
+## 🌐 Live Demo
+
+**👉 [Try DataSense AI live](https://datasense-ai-3v3w.onrender.com)**
+
+> ⏳ Hosted on Render's free tier, so the first load may take 30-60 seconds to wake up.
+
+## 📸 Screenshots
+
+| Dashboard | Data Cleaning |
+|-----------|---------------|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Cleaning](docs/screenshots/cleaning.png) |
+
+| Visualizations | Model Comparison |
+|----------------|------------------|
+| ![Charts](docs/screenshots/charts.png) | ![Models](docs/screenshots/models.png) |
+
 ## ⚙️ Installation
 
 1. Clone the repository
@@ -168,3 +184,4 @@ Future improvements may include:
 B.Tech CSE (AI & ML)
 
 GitHub: https://github.com/Neelu-Verma-26
+LinkedIn: https://www.linkedin.com/in/YOUR-PROFILE
