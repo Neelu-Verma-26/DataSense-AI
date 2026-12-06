@@ -23,3 +23,5 @@ analysis_report.txt
 
 # Python environment
 .venv/
+
+static/*.png
