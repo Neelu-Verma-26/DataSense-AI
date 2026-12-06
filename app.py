@@ -19,6 +19,8 @@ import joblib
 app = Flask(__name__)
 app.secret_key =  "datasense_ai_secret_key"
 
+os.makedirs("static", exist_ok=True)
+
 def generate_dataset_report(df):
     rows = df.shape[0]
     columns = df.shape[1]
@@ -1135,6 +1137,7 @@ def prepare_ml():
             best_pipeline = pipeline
             best_model_name = "Logistic Regression"
 
+    os.makedirs("models", exist_ok=True)
     model_path = os.path.join("models", "best_model.pkl")
     model_data = {
         "pipeline": best_pipeline,

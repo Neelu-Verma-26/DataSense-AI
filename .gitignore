@@ -19,6 +19,7 @@ logs/*.log
 models/
 uploads/
 reports/
+analysis_report.txt
 
 # Python environment
 .venv/
